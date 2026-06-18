@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+build/
+*/build/
+local.properties
+captures/
+.cxx/
+.kotlin/
+
+*.apk
+*.aab
+
+*.mp4
+chunks/
+videos/
