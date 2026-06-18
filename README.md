@@ -106,12 +106,3 @@ Ou abrir no Android Studio e carregar Run ▶
 - Persistem entre sessões — não precisas de reconfigurar
 - Valores default aproximados para câmara de lado num campo standard
 
----
-
-## Próximos passos sugeridos
-
-- [ ] Forçar 120fps via Camera2Interop
-- [ ] Mostrar clip de vídeo do impacto (ExoPlayer) em vez de frame estático
-- [ ] Calibração automática das zonas (deteção de linhas do campo com OpenCV)
-- [ ] Histórico de lances na sessão
-- [ ] Exportar clip do impacto para galeria
